@@ -4,9 +4,9 @@
  "total": 35,
  "average": 72.9,
  "tiers": {
+  "Certified": 10,
   "Holy Grail": 3,
-  "Top Shelf": 4,
-  "Certified": 10
+  "Top Shelf": 4
  },
  "reviews": [
   {
@@ -263,6 +263,28 @@
    "author": "Gabriel Guimaraes"
   },
   {
+   "artist": "Tim Maia",
+   "album": "Racional (Vol.1)",
+   "headline": "A Spiritual Awakening",
+   "score": 85,
+   "tier": "Certified",
+   "date": "2026-11-03",
+   "url": "https://spinning-website-584113.framer.app/reviews/racional-(vol.1)",
+   "cover": "https://framerusercontent.com/images/uzUzDS2ZYpuqxfO2CWFWEvYfyQ.webp?width=400",
+   "author": "Gabriel Guimaraes"
+  },
+  {
+   "artist": "Kanye West",
+   "album": "Donda 2 (Reissue)",
+   "headline": "A Portrait of Collapse",
+   "score": 45,
+   "tier": "",
+   "date": "2026-11-03",
+   "url": "https://spinning-website-584113.framer.app/reviews/donda-2-(reissue)",
+   "cover": "https://framerusercontent.com/images/xH6psJJWRv4Tv6MkZ9SMykiHKQI.webp?width=400",
+   "author": "Gabriel Guimaraes"
+  },
+  {
    "artist": "King Crimson",
    "album": "Three of a Perfect Pair",
    "headline": "The Beauty of Disorder",
@@ -293,17 +315,6 @@
    "date": "2026-11-03",
    "url": "https://spinning-website-584113.framer.app/reviews/wish-you-were-here",
    "cover": "https://framerusercontent.com/images/TvBHJiNRtzbiBEa1CYFnemAyaro.webp?width=400",
-   "author": "Gabriel Guimaraes"
-  },
-  {
-   "artist": "Tim Maia",
-   "album": "Racional (Vol.1)",
-   "headline": "A Spiritual Awakening",
-   "score": 85,
-   "tier": "Certified",
-   "date": "2026-11-03",
-   "url": "https://spinning-website-584113.framer.app/reviews/racional-%28vol.1%29",
-   "cover": "https://framerusercontent.com/images/uzUzDS2ZYpuqxfO2CWFWEvYfyQ.webp?width=400",
    "author": "Gabriel Guimaraes"
   },
   {
@@ -382,18 +393,7 @@
    "url": "https://spinning-website-584113.framer.app/reviews/chromakopia",
    "cover": "https://framerusercontent.com/images/1nWg8KJHy9lqyeQZXdRAqRrHVk.jpg?width=400",
    "author": "Gabriel Guimaraes"
-  },
-  {
-   "artist": "Kanye West",
-   "album": "Donda 2 (Reissue)",
-   "headline": "A Portrait of Collapse",
-   "score": 45,
-   "tier": "",
-   "date": "2026-11-03",
-   "url": "https://spinning-website-584113.framer.app/reviews/donda-2-%28reissue%29",
-   "cover": "https://framerusercontent.com/images/xH6psJJWRv4Tv6MkZ9SMykiHKQI.webp?width=400",
-   "author": "Gabriel Guimaraes"
   }
  ],
- "updatedAt": "2026-12-14T02:15:00Z"
+ "updatedAt": "2026-12-14T01:22:46Z"
 }
