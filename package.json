@@ -1,0 +1,8 @@
+{
+ "name": "heavy-rotation-widget-data",
+ "private": true,
+ "type": "module",
+ "dependencies": {
+  "framer-api": "latest"
+ }
+}

@@ -1,0 +1,39 @@
+name: Update widget data
+
+on:
+  schedule:
+    - cron: "17 * * * *" # hourly
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-latest
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Rebuild latest.json from Framer
+        env:
+          FRAMER_API_KEY: ${{ secrets.FRAMER_API_KEY }}
+          FRAMER_PROJECT_URL: https://framer.com/projects/d7cBxSKHGHx2TmsGTIfp
+        run: node scripts/build-latest.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "heavy-rotation-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add latest.json
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Update widget data"
+            git push
+          fi

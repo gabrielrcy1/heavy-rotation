@@ -1,7 +1,7 @@
 # heavy-rotation
 
 Data for the Heavy Rotation iPhone home-screen widget (built with the Scriptable app).
-The widget downloads `latest.json` from this repo. Nothing here runs on its own.
+The widget downloads `latest.json` from this repo. A GitHub Action (`.github/workflows/update-latest.yml`) rebuilds it every hour from the Heavy Rotation CMS using the Framer Server API. It needs the repo secret `FRAMER_API_KEY`.
 
 ## What is in here
 
