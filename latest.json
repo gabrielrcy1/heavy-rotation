@@ -1,7 +1,7 @@
 {
  "site": "Heavy Rotation",
  "siteUrl": "https://spinning-website-584113.framer.app",
- "total": 34,
+ "total": 35,
  "average": 72.9,
  "tiers": {
   "Holy Grail": 3,
@@ -9,6 +9,17 @@
   "Certified": 10
  },
  "reviews": [
+  {
+   "artist": "POiSON GiRL FRiEND",
+   "album": "Melting Moment",
+   "headline": "An Undeniably Original, Yet Flawed Experiment",
+   "score": 70,
+   "tier": "",
+   "date": "2026-12-08",
+   "url": "https://spinning-website-584113.framer.app/reviews/melting-moment-poison-girl-friend",
+   "cover": "https://framerusercontent.com/images/xOWvTBD1W23zwqimEZ7l5gZupPw.jpg?width=400",
+   "author": "Gabriel Guimaraes"
+  },
   {
    "artist": "Don Toliver",
    "album": "Nitrous",
@@ -384,5 +395,5 @@
    "author": "Gabriel Guimaraes"
   }
  ],
- "updatedAt": "2026-12-05T20:00:00Z"
+ "updatedAt": "2026-12-14T02:15:00Z"
 }
