@@ -56,7 +56,7 @@ try {
       score,
       tier: tierOf(score),
       date: date.toISOString().slice(0, 10),
-      url: `${SITE_URL}/reviews/${it.slug}`,
+      url: `${SITE_URL}/reviews/${it.slug.replace(/\(/g, "%28").replace(/\)/g, "%29")}`,
       cover: imageUrl(it.fieldData?.[id["Artwork"]]),
       author: f("Author"),
     })
@@ -90,7 +90,10 @@ const diffs = items.filter((r, i) => JSON.stringify(r) !== JSON.stringify(old.re
 console.log(`${diffs.length} review(s) new or changed:`, diffs.map(r => `${r.artist} - ${r.album}`).join("; "))
 
 const tiers = {}
-for (const r of items) if (r.tier) tiers[r.tier] = (tiers[r.tier] || 0) + 1
+for (const t of ["Holy Grail", "Top Shelf", "Certified"]) {
+  const n = items.filter(r => r.tier === t).length
+  if (n) tiers[t] = n
+}
 const out = {
   site: "Heavy Rotation",
   siteUrl: SITE_URL,
